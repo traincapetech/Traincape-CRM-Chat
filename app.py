@@ -7,6 +7,11 @@ from profiles import profile_bp
 from groups import groups_bp
 from flask_socketio import SocketIO
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 app = Flask(__name__)
 # socketio = SocketIO(app, cors_allowed_origins="*")
 socketio = SocketIO(app, cors_allowed_origins="*", async_mode="threading")
